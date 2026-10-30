@@ -1,0 +1,35 @@
+{
+    "name": "Norra - Trip Planner",
+    "short_name": "Norra",
+    "start_url": ".",
+    "display": "standalone",
+    "background_color": "#F8FAF9",
+    "theme_color": "#0F766E",
+    "description": "Norra - a trip planner whose data lives in storage you own.",
+    "orientation": "portrait-primary",
+    "prefer_related_applications": false,
+    "icons": [
+        {
+            "src": "icons/Icon-192.png",
+            "sizes": "192x192",
+            "type": "image/png"
+        },
+        {
+            "src": "icons/Icon-512.png",
+            "sizes": "512x512",
+            "type": "image/png"
+        },
+        {
+            "src": "icons/Icon-maskable-192.png",
+            "sizes": "192x192",
+            "type": "image/png",
+            "purpose": "maskable"
+        },
+        {
+            "src": "icons/Icon-maskable-512.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "maskable"
+        }
+    ]
+}
